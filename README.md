@@ -1,0 +1,43 @@
+# Blender 3D Models
+
+3D models, simulations and animations I made while learning Blender. I use these skills to make and adjust props for my Unity games, such as [The Endless Hallway](https://github.com/Basit0012/Game/tree/feat/production-vertical-slice).
+
+## Models
+
+| | |
+|---|---|
+| ![Chess set](renders/chess-set.png)<br>**Chess set** · [file](models/chess-set.blend) | ![Rubik's cubes](renders/rubiks-cubes.png)<br>**Rubik's cubes** · [file](models/rubiks-cubes.blend) |
+| ![Perfume bottle](renders/perfume-bottle.png)<br>**Perfume bottle** · [file](models/perfume-bottle.blend) | ![Table and chairs](renders/table-and-chairs.png)<br>**Table and chairs** · [file](models/table-and-chairs.blend) |
+| ![Grenade](renders/grenade.png)<br>**Grenade** · [file](models/grenade.blend) | ![House](renders/house.png)<br>**House** · [file](models/house.blend) |
+| ![Bowl and ball](renders/bowl-and-ball.png)<br>**Bowl and ball** · [file](models/bowl-and-ball.blend) | ![Choco chip cookie](renders/choco-chip-cookie.png)<br>**Choco chip cookie** · [file](models/choco-chip-cookie.blend) |
+
+## Simulation and animation practice
+
+| File | Technique |
+|---|---|
+| [ocean-waves](practice/ocean-waves.blend) | Ocean and Shrinkwrap modifiers |
+| [cloth-curtain](practice/cloth-curtain.blend) | Cloth simulation with wind |
+| [falling-ball-physics](practice/falling-ball-physics.blend) | Soft body and collision |
+| [dynamic-paint](practice/dynamic-paint.blend) | Dynamic Paint and soft body |
+| [liquid-simulation](practice/liquid-simulation.blend) | Fluid simulation with an effector |
+| [water-into-mug](practice/water-into-mug.blend) | Fluid simulation and collision |
+| [fire-simulation](practice/fire-simulation.blend) | Fluid domain and flow |
+| [conveyor-animation](practice/conveyor-animation.blend) | Array and Curve modifiers, keyframes |
+| [orbit-animation](practice/orbit-animation.blend) | Keyframe animation |
+| [array-modifier-cube](practice/array-modifier-cube.blend) | Array modifier |
+| [road-with-trees](practice/road-with-trees.blend) | Scene layout |
+
+## Animation
+
+[Watch my Blender animation on YouTube](https://www.youtube.com/watch?v=4lvplNIqsPE)
+
+## Known limits and next steps
+
+- [ ] These are learning pieces, not game-ready assets yet.
+- [ ] Add UV maps, textures and better materials to the best models.
+- [ ] Make low-poly versions and export them as FBX for Unity.
+- [ ] Simulation caches are not included, so bake each simulation again before playing it.
+
+## Open the files
+
+Use Blender 5.0 or later.
