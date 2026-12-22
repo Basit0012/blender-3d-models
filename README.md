@@ -33,6 +33,8 @@ The chess set, perfume bottle, grenade, and table and chairs images use studio l
 
 [Watch my Blender animation on YouTube](https://www.youtube.com/watch?v=4lvplNIqsPE)
 
+A night street scene that I assembled, lit and animated. It includes some downloaded models.
+
 ## Known limits and next steps
 
 - [ ] These are learning pieces, not game-ready assets yet.
@@ -43,3 +45,13 @@ The chess set, perfume bottle, grenade, and table and chairs images use studio l
 ## Open the files
 
 Use Blender 5.0 or later.
+
+## My games
+
+- [The Endless Hallway](https://github.com/Basit0012/Game/tree/feat/production-vertical-slice): first-person horror in Unity
+- [Magma Ridge](https://github.com/Basit0012/Magma-Ridge-Off-Road-Simulator): off-road driving in Unity
+- [Relic Dash](https://github.com/Basit0012/Game-Navmesh): third-person collect-and-evade in Unity
+
+## Contact
+
+I'm open to Unity internships and junior roles: [LinkedIn](https://www.linkedin.com/in/md-abdul-basit18/) · [basitworks144@gmail.com](mailto:basitworks144@gmail.com)
