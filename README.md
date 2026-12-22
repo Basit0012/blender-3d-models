@@ -11,6 +11,8 @@
 | ![Grenade](renders/grenade.png)<br>**Grenade** · [file](models/grenade.blend) | ![House](renders/house.png)<br>**House** · [file](models/house.blend) |
 | ![Bowl and ball](renders/bowl-and-ball.png)<br>**Bowl and ball** · [file](models/bowl-and-ball.blend) | ![Choco chip cookie](renders/choco-chip-cookie.png)<br>**Choco chip cookie** · [file](models/choco-chip-cookie.blend) |
 
+The chess set, perfume bottle, grenade, and table and chairs images use studio lighting and a camera set up with help from an AI assistant.
+
 ## Simulation and animation practice
 
 | File | Technique |
