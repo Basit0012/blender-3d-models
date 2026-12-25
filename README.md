@@ -11,9 +11,11 @@
 | ![Grenade](renders/grenade.png)<br>**Grenade** · [file](models/grenade.blend) | ![House](renders/house.png)<br>**House** · [file](models/house.blend) |
 | ![Bowl and ball](renders/bowl-and-ball.png)<br>**Bowl and ball** · [file](models/bowl-and-ball.blend) | ![Choco chip cookie](renders/choco-chip-cookie.png)<br>**Choco chip cookie** · [file](models/choco-chip-cookie.blend) |
 
-The chess set, perfume bottle, grenade, and table and chairs images use studio lighting and a camera set up with help from an AI assistant.
+The chess set, perfume bottle, grenade, and first table and chairs images use studio lighting and a camera set up with help from an AI assistant.
 
 The Rubik's cubes are my model; their stickers were repainted with help from an AI assistant, so every cube has nine of each colour.
+
+The table and chairs were rebuilt with an AI assistant: walnut table, upholstered chairs, plates, cutlery and tulips. My original is still here: [file](models/table-and-chairs-first-version.blend), [picture](renders/table-and-chairs-first-version.png).
 
 ## Simulation and animation practice
 
