@@ -62,7 +62,7 @@ A night street scene that I assembled, lit and animated. It includes some downlo
 ## Known limits and next steps
 
 - [ ] These are learning pieces, not game-ready assets yet.
-- [ ] Add UV maps, textures and better materials to the best models.
+- [ ] Add UV maps and baked textures: the materials are made in Blender's shader nodes, so they don't export to other programs yet.
 - [ ] Make low-poly versions and export them as FBX for Unity.
 - [ ] Simulation caches are not included, so bake each simulation again before playing it.
 
