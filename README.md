@@ -21,6 +21,7 @@ The first pictures of the chess set, perfume bottle, grenade, and table and chai
 - **Grenade:** the round body is cut into blocks, with worn olive paint, a bent safety lever, a pin and a brass ring.
 - **House:** same walls, roof, door and chimney, now a timber-framed cottage at dusk with single shingles, lit windows and a garden.
 - **Bowl and ball:** the squares became stitched cloth panels, and the bowl is glazed pottery in the same blue and yellow.
+- **Choco chip cookie:** cracked dough, chocolate chunks, crumbs, a glazed blue plate and a glass of milk.
 
 The Rubik's cubes are my model; their stickers were repainted with help from an AI assistant, so every cube has nine of each colour.
 
