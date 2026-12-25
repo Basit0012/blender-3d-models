@@ -35,7 +35,7 @@ These are the exercises I learned each technique with. I later upgraded the prac
 
 | File | Technique |
 |---|---|
-| [ocean-waves](practice/ocean-waves.blend) | Ocean and Shrinkwrap modifiers |
+| ![Ocean](renders/ocean-waves.webp)<br>**Ocean** · [file](practice/ocean-waves.blend) · [still](renders/ocean-waves.png) | Ocean and Shrinkwrap modifiers. A rough sea at sunrise with a lifebuoy riding it. The sea fades into itself one loop earlier, so the clip repeats without a cut |
 | ![Curtain](renders/cloth-curtain.webp)<br>**Curtain** · [file](practice/cloth-curtain.blend) · [still](renders/cloth-curtain.png) | Cloth simulation with wind. Same cloth and wind, now a linen curtain at a sunny window |
 | ![Soft ball](renders/falling-ball-physics.webp)<br>**Soft ball** · [file](practice/falling-ball-physics.blend) · [still](renders/falling-ball-physics.png) | Soft body and collision. My jelly ball squeezes past the same four blocks, now in a studio with better light |
 | ![Ball in a pool](renders/dynamic-paint.webp)<br>**Ball in a pool** · [file](practice/dynamic-paint.blend) · [still](renders/dynamic-paint.png) | Dynamic Paint and soft body. The surface I made ripple is now water in a tiled pool |
