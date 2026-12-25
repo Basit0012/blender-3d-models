@@ -39,7 +39,7 @@ These are the exercises I learned each technique with. I later upgraded the prac
 | ![Curtain](renders/cloth-curtain.webp)<br>**Curtain** · [file](practice/cloth-curtain.blend) · [still](renders/cloth-curtain.png) | Cloth simulation with wind. Same cloth and wind, now a linen curtain at a sunny window |
 | [falling-ball-physics](practice/falling-ball-physics.blend) | Soft body and collision |
 | ![Ball in a pool](renders/dynamic-paint.webp)<br>**Ball in a pool** · [file](practice/dynamic-paint.blend) · [still](renders/dynamic-paint.png) | Dynamic Paint and soft body. The surface I made ripple is now water in a tiled pool |
-| [liquid-simulation](practice/liquid-simulation.blend) | Fluid simulation with an effector |
+| ![Honey](renders/liquid-simulation.webp)<br>**Honey** · [file](practice/liquid-simulation.blend) · [still](renders/liquid-simulation.png) | Fluid simulation with an effector. Thick honey poured into a stone box, on the setup I practised |
 | [water-into-mug](practice/water-into-mug.blend) | Fluid simulation and collision |
 | ![Campfire](renders/fire-simulation.webp)<br>**Campfire** · [file](practice/fire-simulation.blend) · [still](renders/fire-simulation.png) | Fluid domain and flow. The first file held a liquid that never caught fire. This one burns: fire, logs, stones and embers |
 | ![Conveyor belt](renders/conveyor-animation.webp)<br>**Conveyor belt** · [file](practice/conveyor-animation.blend) · [still](renders/conveyor-animation.png) | Array and Curve modifiers, keyframes. The belt still runs on my curve; it now has ribs, a steel frame and taped parcels |
