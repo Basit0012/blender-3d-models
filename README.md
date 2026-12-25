@@ -51,6 +51,12 @@ Ball on steps was built with an AI assistant for my portfolio, as a new take on 
 
 A night street scene that I assembled, lit and animated. It includes some downloaded models.
 
+![The burnt car, with smoke rising from it](renders/burnt-car.webp)
+
+**The burnt car.** Another version of the same street, made with an AI assistant. The paint is burnt down to rust, embers glow inside, and the smoke climbs out of the cabin. The .blend file isn't here: it is 579 MB, and the car and street models are downloaded, so they aren't mine to share. The part that burns the car is: [burn_a_car.py](scripts/burn_a_car.py) works on any car.
+
+    blender -b street.blend -P scripts/burn_a_car.py -- --car "Car body" --frames 120
+
 ## Known limits and next steps
 
 - [ ] These are learning pieces, not game-ready assets yet.
