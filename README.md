@@ -13,6 +13,8 @@
 
 The chess set, perfume bottle, grenade, and table and chairs images use studio lighting and a camera set up with help from an AI assistant.
 
+The Rubik's cubes are my model; their stickers were repainted with help from an AI assistant, so every cube has nine of each colour.
+
 ## Simulation and animation practice
 
 | File | Technique |
