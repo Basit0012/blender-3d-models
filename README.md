@@ -10,12 +10,15 @@
 | ![Perfume bottle](renders/perfume-bottle.png)<br>**Perfume bottle** · [file](models/perfume-bottle.blend) | ![Table and chairs](renders/table-and-chairs.png)<br>**Table and chairs** · [file](models/table-and-chairs.blend) |
 | ![Grenade](renders/grenade.png)<br>**Grenade** · [file](models/grenade.blend) | ![House](renders/house.png)<br>**House** · [file](models/house.blend) |
 | ![Bowl and ball](renders/bowl-and-ball.png)<br>**Bowl and ball** · [file](models/bowl-and-ball.blend) | ![Choco chip cookie](renders/choco-chip-cookie.png)<br>**Choco chip cookie** · [file](models/choco-chip-cookie.blend) |
+| ![Ball on steps](renders/ball-on-steps.png)<br>**Ball on steps** (animated) · [file](models/ball-on-steps.blend) | |
 
 The chess set, perfume bottle, grenade, and first table and chairs images use studio lighting and a camera set up with help from an AI assistant.
 
 The Rubik's cubes are my model; their stickers were repainted with help from an AI assistant, so every cube has nine of each colour.
 
 The table and chairs were rebuilt with an AI assistant: walnut table, upholstered chairs, plates, cutlery and tulips. My original is still here: [file](models/table-and-chairs-first-version.blend), [picture](renders/table-and-chairs-first-version.png).
+
+Ball on steps was built with an AI assistant for my portfolio, as a new take on [falling-ball-physics](practice/falling-ball-physics.blend). Its movement is saved as keyframes, so it plays without baking.
 
 ## Simulation and animation practice
 
