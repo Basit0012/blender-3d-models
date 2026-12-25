@@ -19,6 +19,7 @@ The first pictures of the chess set, perfume bottle, grenade, and table and chai
 - **Chess set:** my pieces, smoothed and turned in ebony and boxwood, on a new walnut board with a brass line.
 - **Perfume bottle:** real glass in my faceted shape, with perfume inside, a gold cap and a new FOG label.
 - **Grenade:** the round body is cut into blocks, with worn olive paint, a bent safety lever, a pin and a brass ring.
+- **House:** same walls, roof, door and chimney, now a timber-framed cottage at dusk with single shingles, lit windows and a garden.
 
 The Rubik's cubes are my model; their stickers were repainted with help from an AI assistant, so every cube has nine of each colour.
 
