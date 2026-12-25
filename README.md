@@ -16,7 +16,7 @@ The chess set, perfume bottle, grenade, and first table and chairs images use st
 
 The Rubik's cubes are my model; their stickers were repainted with help from an AI assistant, so every cube has nine of each colour.
 
-The table and chairs were rebuilt with an AI assistant: walnut table, upholstered chairs, plates, cutlery and tulips. My original is still here: [file](models/table-and-chairs-first-version.blend), [picture](renders/table-and-chairs-first-version.png).
+The table and chairs were rebuilt with an AI assistant: walnut table, upholstered chairs, plates, cutlery and tulips. My original is in [first-versions](first-versions).
 
 Ball on steps was built with an AI assistant for my portfolio, as a new take on [falling-ball-physics](practice/falling-ball-physics.blend). Its movement is saved as keyframes, so it plays without baking.
 
