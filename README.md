@@ -41,7 +41,7 @@ These are the exercises I learned each technique with. I later upgraded the prac
 | ![Ball in a pool](renders/dynamic-paint.webp)<br>**Ball in a pool** · [file](practice/dynamic-paint.blend) · [still](renders/dynamic-paint.png) | Dynamic Paint and soft body. The surface I made ripple is now water in a tiled pool |
 | [liquid-simulation](practice/liquid-simulation.blend) | Fluid simulation with an effector |
 | [water-into-mug](practice/water-into-mug.blend) | Fluid simulation and collision |
-| [fire-simulation](practice/fire-simulation.blend) | Fluid domain and flow |
+| ![Campfire](renders/fire-simulation.webp)<br>**Campfire** · [file](practice/fire-simulation.blend) · [still](renders/fire-simulation.png) | Fluid domain and flow. The first file held a liquid that never caught fire. This one burns: fire, logs, stones and embers |
 | ![Conveyor belt](renders/conveyor-animation.webp)<br>**Conveyor belt** · [file](practice/conveyor-animation.blend) · [still](renders/conveyor-animation.png) | Array and Curve modifiers, keyframes. The belt still runs on my curve; it now has ribs, a steel frame and taped parcels |
 | ![Orbits](renders/orbit-animation.webp)<br>**Orbits** · [file](practice/orbit-animation.blend) · [still](renders/orbit-animation.png) | Keyframe animation. Planets with their own surfaces, rings and a sun, on the orbits I animated |
 | [array-modifier-cube](practice/array-modifier-cube.blend) | Array modifier |
