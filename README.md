@@ -37,7 +37,7 @@ These are the exercises I learned each technique with. I later upgraded the prac
 |---|---|
 | [ocean-waves](practice/ocean-waves.blend) | Ocean and Shrinkwrap modifiers |
 | ![Curtain](renders/cloth-curtain.webp)<br>**Curtain** · [file](practice/cloth-curtain.blend) · [still](renders/cloth-curtain.png) | Cloth simulation with wind. Same cloth and wind, now a linen curtain at a sunny window |
-| [falling-ball-physics](practice/falling-ball-physics.blend) | Soft body and collision |
+| ![Soft ball](renders/falling-ball-physics.webp)<br>**Soft ball** · [file](practice/falling-ball-physics.blend) · [still](renders/falling-ball-physics.png) | Soft body and collision. My jelly ball squeezes past the same four blocks, now in a studio with better light |
 | ![Ball in a pool](renders/dynamic-paint.webp)<br>**Ball in a pool** · [file](practice/dynamic-paint.blend) · [still](renders/dynamic-paint.png) | Dynamic Paint and soft body. The surface I made ripple is now water in a tiled pool |
 | ![Honey](renders/liquid-simulation.webp)<br>**Honey** · [file](practice/liquid-simulation.blend) · [still](renders/liquid-simulation.png) | Fluid simulation with an effector. Thick honey poured into a stone box, on the setup I practised |
 | [water-into-mug](practice/water-into-mug.blend) | Fluid simulation and collision |
