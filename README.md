@@ -31,6 +31,8 @@ Ball on steps was built with an AI assistant for my portfolio, as a new take on 
 
 ## Simulation and animation practice
 
+These are the exercises I learned each technique with. I later upgraded the practice scenes the same way as the models, with an AI assistant: the technique in each file is the one I practised, the materials, light and surroundings are new. My originals are in [first-versions](first-versions).
+
 | File | Technique |
 |---|---|
 | [ocean-waves](practice/ocean-waves.blend) | Ocean and Shrinkwrap modifiers |
@@ -41,7 +43,7 @@ Ball on steps was built with an AI assistant for my portfolio, as a new take on 
 | [water-into-mug](practice/water-into-mug.blend) | Fluid simulation and collision |
 | [fire-simulation](practice/fire-simulation.blend) | Fluid domain and flow |
 | [conveyor-animation](practice/conveyor-animation.blend) | Array and Curve modifiers, keyframes |
-| [orbit-animation](practice/orbit-animation.blend) | Keyframe animation |
+| ![Orbits](renders/orbit-animation.webp)<br>**Orbits** · [file](practice/orbit-animation.blend) · [still](renders/orbit-animation.png) | Keyframe animation. Planets with their own surfaces, rings and a sun, on the orbits I animated |
 | [array-modifier-cube](practice/array-modifier-cube.blend) | Array modifier |
 | [road-with-trees](practice/road-with-trees.blend) | Scene layout |
 
