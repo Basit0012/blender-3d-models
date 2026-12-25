@@ -42,7 +42,7 @@ These are the exercises I learned each technique with. I later upgraded the prac
 | ![Honey](renders/liquid-simulation.webp)<br>**Honey** · [file](practice/liquid-simulation.blend) · [still](renders/liquid-simulation.png) | Fluid simulation with an effector. Thick honey poured into a stone box, on the setup I practised |
 | [water-into-mug](practice/water-into-mug.blend) | Fluid simulation and collision |
 | ![Campfire](renders/fire-simulation.webp)<br>**Campfire** · [file](practice/fire-simulation.blend) · [still](renders/fire-simulation.png) | Fluid domain and flow. The first file held a liquid that never caught fire. This one burns: fire, logs, stones and embers |
-| ![Conveyor belt](renders/conveyor-animation.webp)<br>**Conveyor belt** · [file](practice/conveyor-animation.blend) · [still](renders/conveyor-animation.png) | Array and Curve modifiers, keyframes. The belt still runs on my curve; it now has ribs, a steel frame and taped parcels |
+| ![Conveyor belt](renders/conveyor-animation.webp)<br>**Conveyor belt** · [file](practice/conveyor-animation.blend) · [still](renders/conveyor-animation.png) | Array and Curve modifiers, keyframes. The belt still runs on my curve; it now has ribs, a steel frame, and parcels that drop on, ride across and tip into a crate |
 | ![Orbits](renders/orbit-animation.webp)<br>**Orbits** · [file](practice/orbit-animation.blend) · [still](renders/orbit-animation.png) | Keyframe animation. Planets with their own surfaces, rings and a sun, on the orbits I animated |
 | [array-modifier-cube](practice/array-modifier-cube.blend) | Array modifier |
 | [road-with-trees](practice/road-with-trees.blend) | Scene layout |
