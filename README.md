@@ -45,7 +45,7 @@ These are the exercises I learned each technique with. I later upgraded the prac
 | ![Conveyor belt](renders/conveyor-animation.webp)<br>**Conveyor belt** · [file](practice/conveyor-animation.blend) · [still](renders/conveyor-animation.png) | Array and Curve modifiers, keyframes. The belt still runs on my curve; it now has ribs, a steel frame, and parcels that drop on, ride across and tip into a crate |
 | ![Orbits](renders/orbit-animation.webp)<br>**Orbits** · [file](practice/orbit-animation.blend) · [still](renders/orbit-animation.png) | Keyframe animation. Planets with their own surfaces, rings and a sun, on the orbits I animated |
 | ![Coloured cubes](renders/array-modifier-cube.webp)<br>**Coloured cubes** · [file](practice/array-modifier-cube.blend) · [still](renders/array-modifier-cube.png) | Array modifier. The same array of cubes, now rounded and lacquered on a dark reflecting floor |
-| [road-with-trees](practice/road-with-trees.blend) | Scene layout |
+| ![Autumn road](renders/road-with-trees.webp)<br>**Autumn road** · [file](practice/road-with-trees.blend) · [still](renders/road-with-trees.png) | Scene layout. The same road and trees at sunrise, with mist, a worn road and falling leaves |
 
 ## Animation
 
