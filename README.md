@@ -12,7 +12,11 @@
 | ![Bowl and ball](renders/bowl-and-ball.png)<br>**Bowl and ball** · [file](models/bowl-and-ball.blend) | ![Choco chip cookie](renders/choco-chip-cookie.png)<br>**Choco chip cookie** · [file](models/choco-chip-cookie.blend) |
 | ![Ball on steps](renders/ball-on-steps.png)<br>**Ball on steps** (animated) · [file](models/ball-on-steps.blend) | |
 
-The chess set, perfume bottle, grenade, and first table and chairs images use studio lighting and a camera set up with help from an AI assistant.
+The first pictures of the chess set, perfume bottle, grenade, and table and chairs used studio lighting and a camera set up with help from an AI assistant.
+
+**Second versions.** I later upgraded these models with an AI assistant, keeping my designs. The files as I first made them are in [first-versions](first-versions).
+
+- **Chess set:** my pieces, smoothed and turned in ebony and boxwood, on a new walnut board with a brass line.
 
 The Rubik's cubes are my model; their stickers were repainted with help from an AI assistant, so every cube has nine of each colour.
 
