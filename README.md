@@ -42,7 +42,7 @@ These are the exercises I learned each technique with. I later upgraded the prac
 | [liquid-simulation](practice/liquid-simulation.blend) | Fluid simulation with an effector |
 | [water-into-mug](practice/water-into-mug.blend) | Fluid simulation and collision |
 | [fire-simulation](practice/fire-simulation.blend) | Fluid domain and flow |
-| [conveyor-animation](practice/conveyor-animation.blend) | Array and Curve modifiers, keyframes |
+| ![Conveyor belt](renders/conveyor-animation.webp)<br>**Conveyor belt** · [file](practice/conveyor-animation.blend) · [still](renders/conveyor-animation.png) | Array and Curve modifiers, keyframes. The belt still runs on my curve; it now has ribs, a steel frame and taped parcels |
 | ![Orbits](renders/orbit-animation.webp)<br>**Orbits** · [file](practice/orbit-animation.blend) · [still](renders/orbit-animation.png) | Keyframe animation. Planets with their own surfaces, rings and a sun, on the orbits I animated |
 | [array-modifier-cube](practice/array-modifier-cube.blend) | Array modifier |
 | [road-with-trees](practice/road-with-trees.blend) | Scene layout |
