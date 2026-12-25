@@ -36,7 +36,7 @@ These are the exercises I learned each technique with. I later upgraded the prac
 | File | Technique |
 |---|---|
 | [ocean-waves](practice/ocean-waves.blend) | Ocean and Shrinkwrap modifiers |
-| [cloth-curtain](practice/cloth-curtain.blend) | Cloth simulation with wind |
+| ![Curtain](renders/cloth-curtain.webp)<br>**Curtain** · [file](practice/cloth-curtain.blend) · [still](renders/cloth-curtain.png) | Cloth simulation with wind. Same cloth and wind, now a linen curtain at a sunny window |
 | [falling-ball-physics](practice/falling-ball-physics.blend) | Soft body and collision |
 | ![Ball in a pool](renders/dynamic-paint.webp)<br>**Ball in a pool** · [file](practice/dynamic-paint.blend) · [still](renders/dynamic-paint.png) | Dynamic Paint and soft body. The surface I made ripple is now water in a tiled pool |
 | [liquid-simulation](practice/liquid-simulation.blend) | Fluid simulation with an effector |
